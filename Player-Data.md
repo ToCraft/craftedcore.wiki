@@ -1,3 +1,15 @@
+---
+layout: page
+title: Player Data
+description: >
+  Register and access custom player data
+hide_description: false
+sitemap: false
+---
+
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 ## Registering a custom player data tag
 
 First, you need to register a tag in the player data that should be watched.
@@ -49,3 +61,5 @@ Requires the tag to be [registered](#registering-a-custom-player-data-tag)!
 PlayerDataRegistry.writeTag(player, key, value);
 ~~~
 
+Continue with [Player Profile](/docs/craftedcore/Player-Profile){:.heading.flip-title}
+{:.read-more}

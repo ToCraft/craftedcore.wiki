@@ -1,3 +1,15 @@
+---
+layout: page
+title: Player Profile
+description: >
+  Get Player Data from Mojang's API
+hide_description: false
+sitemap: false
+---
+
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 This class uses [Mojang's API] to fetch general data about players.
 
 ## Data

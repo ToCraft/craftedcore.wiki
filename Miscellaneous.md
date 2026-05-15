@@ -1,3 +1,14 @@
+---
+layout: page
+title: Miscellaneous
+description: >
+    How-To use miscellaneous CraftedCore features
+hide_description: false
+sitemap: false
+---
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 ## TimerOverlayRenderer
 
 Here's an example implementation:
@@ -46,3 +57,6 @@ TextureCache.getTextureId(namespace, type, prefix, fileType, textureURL);
 // modid:textures/entity/custom_skin_<random numbers>.png
 TextureCache.getTextureId("modid", "entity", "custom_skin_", "png", new URI("https://example.com/skin.png").toURL());
 ~~~
+
+Continue with [Events](/docs/craftedcore/Events){:.heading.flip-title}
+{:.read-more}

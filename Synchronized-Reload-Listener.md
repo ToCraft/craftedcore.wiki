@@ -1,3 +1,12 @@
+---
+layout: page
+title: Synchronized Reload Listener
+description: >
+    How-To use the Synchronized Reload Listener
+hide_description: false
+sitemap: false
+---
+
 ## Creating an example
 
 This example implementation of the `SynchronizedJsonReloadListener`{:.language-java .highlight} will just print every found data in the log.
@@ -30,3 +39,5 @@ The most efficent way is to use the `SynchronizedReloadListenerRegistry`{:.langu
 SynchronizedReloadListenerRegistry.register(new ImplListener(), listenerId);
 ~~~
 
+Continue with [Miscellaneous](/docs/craftedcore/Miscellaneous){:.heading.flip-title}
+{:.read-more}

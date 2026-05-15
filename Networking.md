@@ -1,3 +1,15 @@
+---
+layout: page
+title: Networking
+description: >
+    How-To use the *ModernNetworking*
+hide_description: false
+sitemap: false
+---
+
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 This page describes how to use the 'ModernNetworking' of CraftedCore.
 
 For Minecraft 1.20.5+, you need to additionally register the packets the server might receive (C2S):
@@ -44,3 +56,6 @@ Sending data to the server (client only):
 ~~~java
 ModernNetworking.sendToServer(packetId, data);
 ~~~
+
+Continue with [Platform Tools](/docs/craftedcore/Platform-Tools){:.heading.flip-title}
+{:.read-more}

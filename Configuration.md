@@ -1,11 +1,23 @@
+---
+layout: page
+title: Configuration
+description: >
+  Create a simple Config file
+hide_description: false
+sitemap: false
+---
+
 ## General
 
 Registered Config files will be saved in the default config directory, most times `config/`.
 
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 ## Structure
 
-Effectively every class that implements `Config` can be read as Configuration.
-It's highly recommended to override the `getName()` method to save performance!
+Effectively every class that implements `Config`{:.language-java .highlight} can be read as Configuration.
+It's highly recommended to override the `getName()`{:.language-java .highlight} method to save performance!
 
 The following example configuration class...
 
@@ -61,14 +73,15 @@ By annotating config files with `@Synchronize`{:.language-java .highlight}, the 
 
 ## Useful methods
 
-* `CONFIG.getName()` --- returns the config name
-* `CONFIG.getPath()` --- returns the path where the config file is saved
-* `CONFIG.save()` --- saves the current values to the json file, recommended, if the values are changed on the runtime
-* `CONFIG.sendToPlayer(player)` --- re-syncs the `@Synchronize`{:.language-java .highlight} fields to the specified player
-* `CONFIG.sendToPlayers(serverLavel)` --- re-syncs the `@Synchronize`{:.language-java .highlight} fields to every player registered in the `ServerLevel`{:.language-java .highlight}
-* `ConfigLoader.getConfigSyncTag(config)` --- returns the `CompoundTag`{:.language-java .highlight} reads the `@Synchronize`{:.language-java .highlight} fields in the specified config and creates a `CompoundTag`{:.language-java .highlight} containing them
-* `ConfigLoader.sendConfigSyncPackages(player)` --- rre-syncs every config to the specified player
-* `ConfigLoader.getConfigByName(name)` --- returns the config, registered with the specified name or `null`{:.language-java .highlight}, if no config was found
-* `ConfigLoader.getConfigNames(config)` --- returns every config name, that matches the specified config <strong>UNSTABLE</strong>
+* `CONFIG.getName()`{:.language-java .highlight .heading.flip-title} --- returns the config name
+* `CONFIG.getPath()`{:.language-java .highlight .heading.flip-title} --- returns the path where the config file is saved
+* `CONFIG.save()`{:.language-java .highlight .heading.flip-title} --- saves the current values to the json file, recommended, if the values are changed on the runtime
+* `CONFIG.sendToPlayer(player)`{:.language-java .highlight .heading.flip-title} --- re-syncs the `@Synchronize`{:.language-java .highlight} fields to the specified player
+* `CONFIG.sendToPlayers(serverLavel)`{:.language-java .highlight .heading.flip-title} --- re-syncs the `@Synchronize`{:.language-java .highlight} fields to every player registered in the `ServerLevel`{:.language-java .highlight}
+* `ConfigLoader.getConfigSyncTag(config)`{:.language-java .highlight .heading.flip-title} --- returns the `CompoundTag`{:.language-java .highlight} reads the `@Synchronize`{:.language-java .highlight} fields in the specified config and creates a `CompoundTag`{:.language-java .highlight} containing them
+* `ConfigLoader.sendConfigSyncPackages(player)`{:.language-java .highlight .heading.flip-title} --- rre-syncs every config to the specified player
+* `ConfigLoader.getConfigByName(name)`{:.language-java .highlight .heading.flip-title} --- returns the config, registered with the specified name or `null`{:.language-java .highlight}, if no config was found
+* `ConfigLoader.getConfigNames(config)`{:.language-java .highlight .heading.flip-title} --- returns every config name, that matches the specified config <strong>UNSTABLE</strong>
 
-Continue with [Networking](/docs/craftedcore/Networking)
+Continue with [Networking](/docs/craftedcore/Networking){:.heading.flip-title}
+{:.read-more}

@@ -1,4 +1,17 @@
+---
+layout: page
+title: Version Checker
+description: >
+  Tools for checking for mod updates
+hide_description: false
+sitemap: false
+---
+
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 Versions containing a `-` will be split and might be differently handled.
+{:.note}
 
 ## Maven Checker
 
@@ -44,3 +57,4 @@ VersionChecker.registerModrinthChecker(modid, slug, modName);
 ~~~
 
 Continue with [Player Data](/docs/craftedcore/Player-Data){:.heading.flip-title}
+{:.read-more}

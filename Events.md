@@ -1,3 +1,15 @@
+---
+layout: page
+title: Events
+description: >
+  Custom events that to work across mod loaders
+hide_description: false
+sitemap: false
+---
+
+0. this unordered seed list will be replaced by toc as unordered list
+{:toc}
+
 ## General
 
 The Events are registered via a custom Event Factory.
@@ -402,6 +414,8 @@ ServerLevelEvents.LEVEL_UNLOAD.register(serverLevel -> LOGGER.debug("unloading s
 
 ~~~
 
+Continue with [Configuration](/docs/craftedcore/Configuration){:.heading.flip-title}
+{:.read-more}
 
 [Event Type]: #event-types
 [Return Type]: #event-return-types
