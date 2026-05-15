@@ -312,7 +312,7 @@ PlayerEvents.REVOKE_ADVANCEMENT.register((player, advancement, criterionKey) -> 
 
 #### Allow Sleep Time
 
-Triggered, when the game checks, whether the player can sleep that this time
+Triggered, when the game checks, whether the player can sleep at this time
 <strong>Return Type: [Void]</strong>
 
 ~~~java
@@ -323,16 +323,35 @@ PlayerEvents.ALLOW_SLEEP_TIME.register((player, sleepingPos, vanillaResult) -> {
 
 ~~~
 
+#### Allow Monsters Nearby
+
+Triggered, when the game checks, whether the player is surrounded by monsters or can sleep
+<strong>Return Type: [Void]</strong>
+
+~~~java
+PlayerEvents.ALLOW_MONSTERS_NEARBY.register((player, sleepingPos, vanillaResult) -> {
+            LOGGER.debug("there are " + (vanillaResult ? "no" : "") + " monsters nearby");
+            return InteractionResult.PASS; // SUCCESS -> Ignore Monsters, FAIL -> Acts as if there are a lot of monsters
+        });
+
+~~~
+
 #### Finished Sleep Time
 
 Triggered, when the game calculates the new time after the players slept. It returns the in game time, the players are waking up to.
 <strong>Return Type: [Custom Callback], Returns: `long`</strong>
 
 ~~~java
-PlayerEvents.SLEEP_FINISHED_TIME.register((level, newTime) -> {
-            LOGGER.debug("players are waking up at " + newTime);
-            return newTime;
-        });
+PlayerEvents.SLEEP_FINISHED_TIME.register((level, currentTime, timeAdjustment) -> {
+        // timeAdjustment equals the new time that will be used. It is only changed by callbacks of the PlayerEvents.SLEEP_FINISHED_TIME. If a mod doesn't use this event / vanilla changes the time, -1 is used.
+        // Therefore, the most secure way to use this function is:
+        if (timeAdjustment == -1) { // check, if another mod already used this event
+                return Optional.of(13000L); // new time
+            } else {
+                    return Optional.empty(); // skip; use the vanilla time / the one of another mod that uses mixins
+            }
+        }
+    };
 
 ~~~
 
